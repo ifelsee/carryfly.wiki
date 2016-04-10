@@ -3,7 +3,8 @@
 # **商家[Seller]**  `[餐厅，超市，奶茶店，快递]`
 ### 属性:
 > 
-  - [x] #id [`sid`]
+  - [x] id [`sid`]
+  - [x] 创建时间 [`createTime`]
   - [x] 名字 [`sname`]
   - [x] 地址 [`saddr`]
   - [x] 联系电话 [`sphone`]
@@ -24,7 +25,8 @@
 # **商品 [Goods]**
 ### 属性
 >
-  - [x] #id [`gid`]
+  - [x] id [`gid`]
+  - [x] 创建时间 [`createTime`]
   - [x] 名字 [`gname`]
   - [x] 价格 [`gprice`]
   - [x] 分类 [`gtype`]
@@ -37,7 +39,8 @@
 ### 属性
 >
   - [x] id [`uid`]
-  - [x] 姓名 [`uname`]
+  - [x] 创建时间 [`createTime`]
+  - [x] 姓名 [`uname`i
   - [x] 地址 [`uaddr`] `楼号,楼层,宿舍号`
   - [x] 手机号 [`uphone`]
   
@@ -64,10 +67,10 @@
 # **任务 [Task]**
 ###属性
 >
-  - [x] #id [`tid`]
+  - [x] id [`tid`]
+  - [x] 创建时间 [`createTime`]
   - [x] 状态 [`tstatus`]（未接收，接收，完成，未完成）
   - [x] 顺带费 [`ttip`]
-  - [x] 发布时间 [`tmakeTime`]
   - [x] 购物车信息 [`tcarInfo`]
   - [x] 发布人 [`tmaker`]
   - [x] 接收人 [`tporter`]
