@@ -1,9 +1,25 @@
 # **Welcome to the carryfly wiki!**
 
+# **系统管理员[Admin]**
+### 属性:
+> 
+  - [x] id [`aid`]
+  - [x] 名字 [`ausrname`]
+  - [x] 密码 [`apwd`]
+  - [x] 邮箱 [`aemail`]
+  - [x] 创建时间 [`createTime`]
+
+### 方法:
+>
+  - [x] @删除商品 [`delGoods()`]
+  - [x] @查看商品列表 [`listGoods()`]
+  - [x] @管理买家列表 
+
 # **商家[Seller]**  `[餐厅，超市，奶茶店，快递]`
 ### 属性:
 > 
-  - [x] id [`sid`]
+  - [x] 用户名 [`susername`]
+  - [x] 密码 [`spwd`]
   - [x] 创建时间 [`createTime`]
   - [x] 名字 [`sname`]
   - [x] 地址 [`saddr`]
@@ -25,7 +41,8 @@
 # **商品 [Goods]**
 ### 属性
 >
-  - [x] id [`gid`]
+  - [x] 用户名 [`gusername`]
+  - [x] 密码 [`gpwd`]
   - [x] 创建时间 [`createTime`]
   - [x] 名字 [`gname`]
   - [x] 价格 [`gprice`]
@@ -38,7 +55,8 @@
 # **用户 [User]**
 ### 属性
 >
-  - [x] id [`uid`]
+  - [x] 用户名 [`uusername`]
+  - [x] 密码 [`upwd`]
   - [x] 创建时间 [`createTime`]
   - [x] 姓名 [`uname`i
   - [x] 地址 [`uaddr`] `楼号,楼层,宿舍号`
