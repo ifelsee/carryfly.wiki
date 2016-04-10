@@ -1,5 +1,5 @@
-#Welcome to the carryfly wiki!
----
+# **Welcome to the carryfly wiki!**
+
 # **商家[Seller]**  `[餐厅，超市，奶茶店，快递]`
 ### 属性:
 > 
@@ -64,10 +64,10 @@
 # **任务 [Task]**
 ###属性
 >
-  - #id [`tid`]
-  - 状态 [`tstatus`]（未接收，接收，完成，未完成）
-  - 顺带费 [`ttip`]
-  - 发布时间 [`tmakeTime`]
-  - 购物车信息 [`tcarInfo`]
-  - 发布人 [`tmaker`]
-  - 接收人 [`tporter`]
+  - [x] #id [`tid`]
+  - [x] 状态 [`tstatus`]（未接收，接收，完成，未完成）
+  - [x] 顺带费 [`ttip`]
+  - [x] 发布时间 [`tmakeTime`]
+  - [x] 购物车信息 [`tcarInfo`]
+  - [x] 发布人 [`tmaker`]
+  - [x] 接收人 [`tporter`]
